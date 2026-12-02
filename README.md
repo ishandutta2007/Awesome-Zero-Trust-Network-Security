@@ -215,3 +215,12 @@ Star the repo if you find it useful!
 **Made for security engineers, platform teams, homelab operators, and developers building identity-aware access without per-seat SaaS lock-in.**  
 
 Let's make zero trust network security more open, auditable, and self-hostable.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Zero-Trust-Network-Security&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Zero-Trust-Network-Security_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Zero-Trust-Network-Security_growth.svg">
+  </picture>
+</a>
